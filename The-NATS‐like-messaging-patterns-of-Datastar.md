@@ -39,7 +39,9 @@ Let's examine how Datastar integrates these technologies:
 
 ###  Hypermedia Implementation
 
-1. **Attribute-Based Navigation**```html
+1. **Attribute-Based Navigation**
+
+```html
 <ds-starfield
     data-attr-center-x="$x"
     data-attr-center-y="$y"
@@ -52,7 +54,9 @@ Let's examine how Datastar integrates these technologies:
   - Provides structured content relationships
 
 
-2. **Reactive State Management**```html
+2. **Reactive State Management**
+
+```html
 <button data-on-click="@get('/endpoint')">
     Open the pod bay doors, HAL.
 </button>
@@ -92,7 +96,9 @@ Let's examine how Datastar implements this integration:
 
 ###  Technical Implementation
 
-1. **Backend-Driven Updates**```go
+1. **Backend-Driven Updates**
+
+```go
 sse.PatchElements(`
     <div id="hal">I'm sorry, Dave. I'm afraid I can't do that.</div>
 `)
