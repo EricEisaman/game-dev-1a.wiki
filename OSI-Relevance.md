@@ -1,4 +1,4 @@
-The [OSI (Open Systems Interconnections) Model](https://en.wikipedia.org/wiki/OSI_model) is a seven-layer framework that helps organize network communication protocols . Let's examine where each of these protocols falls within this structure.
+The [OSI (Open Systems Interconnection) Model](https://en.wikipedia.org/wiki/OSI_model) is a seven-layer framework that helps organize network communication protocols . Let's examine where each of these protocols falls within this structure.
 
 ### Classification Table
 
