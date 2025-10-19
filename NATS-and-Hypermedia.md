@@ -1,27 +1,5 @@
 NATS and Hypermedia are fundamentally different technologies that serve distinct purposes in modern computing systems. Let's examine their key differences and how they relate to each other.
 
-```mermaid
-flowchart TD
-    classDef app fill:#ff9999,color:#000000,stroke:#ff6666
-    classDef trans fill:#99ff99,color:#000000,stroke:#66ff66
-    
-    subgraph App["Application Layer"]
-        direction TB
-        HTTPS["HTTPS"]:::app
-        WSS["WSS"]:::app
-        HYPER["Hypermedia"]:::app
-    end
-    
-    subgraph Trans["Transport Layer"]
-        direction TB
-        TCP["TCP"]:::trans
-        UDP["UDP"]:::trans
-        QUIC["QUIC"]:::trans
-    end
-    
-    App -->|"Encapsulation"| Trans
-```
-
 Let's examine how these technologies compare:
 
 | Aspect | NATS | Hypermedia |
@@ -32,30 +10,6 @@ Let's examine how these technologies compare:
 | Use Cases | Microservices communication, real-time data streaming | Web content, documentation, educational resources |
 | Layer | Application layer messaging protocol | Application layer content format |
 | Scalability | Designed for cloud-native applications and distributed systems | Scales with content complexity and navigation structure |
-
-Let me show you a more detailed diagram of how these technologies relate to each other:
-
-```mermaid
-flowchart TD
-    classDef app fill:#ff9999,color:#000000,stroke:#ff6666
-    classDef trans fill:#99ff99,color:#000000,stroke:#66ff66
-    
-    subgraph App["Application Layer"]
-        direction TB
-        HTTPS["HTTPS"]:::app
-        WSS["WSS"]:::app
-        HYPER["Hypermedia"]:::app
-    end
-    
-    subgraph Trans["Transport Layer"]
-        direction TB
-        TCP["TCP"]:::trans
-        UDP["UDP"]:::trans
-        QUIC["QUIC"]:::trans
-    end
-    
-    App -->|"Encapsulation"| Trans
-```
 
 Let's examine how these technologies can work together:
 
